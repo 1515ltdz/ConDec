@@ -7,8 +7,6 @@
 3. **Data**: Complete image preprocessing and the train/validation/test split beforehand. Each record contains one image path and a conversation, as illustrated below. Training and validation also require a label CSV: its `path_to_image` values must exactly match the JSON `image` values, and it must cover both splits. Use the 14 column names listed below. A value of 1 is positive; the current code maps other numeric values and missing values to 0.
 4. **Paths and outputs**: Use the default layout below or set the corresponding environment variables before launch. Absolute paths are recommended. Images are located by joining the image root with the relative `image` path. Training writes to `checkpoints` under the project root. For a separate new run, ensure it contains no old `checkpoint-*` directories, as the entry point otherwise attempts to resume training. Allow sufficient GPU memory and disk space for models and outputs.
 
-This directory provides training and checkpoint inference code. Preprocessing tools, datasets, base models, and trained weights are not included. Input files must follow the format below; the code does not automatically locate or download CheXpertPlus. Dependency versions are not pinned in this directory.
-
 ## Path configuration
 
 Default locations are relative to the project root. A file-specific environment variable overrides the default derived from the data root.

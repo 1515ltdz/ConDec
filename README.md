@@ -1,6 +1,6 @@
 # ConDec v1
 
-**Consultative Decoding: Progressive Visual Expert Injection for Faithful Radiology Report Generation**
+**Consultative Decoding: Progressive Visual Expert Injection for Accurate Radiology Report Generation**
 
 ## Before running
 
